@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Family Kitchen (Demo)",
+    "slug": "family-kitchen-demo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.familykitchen.demo",
+      "adaptiveIcon": {
+        "backgroundColor": "#7C2D12",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
