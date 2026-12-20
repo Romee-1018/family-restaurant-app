@@ -5,7 +5,7 @@ Roman Uddin, GitHub: https://github.com/Romee-1018
 | Platform | Profile link |
 |---|---|
 | Upwork | https://www.upwork.com/freelancers/~01d511643f172ecbbe |
-| PeoplePerHour | https://www.peopleperhour.com/freelancer/roman-zvayzxma (approval pending) |
+| PeoplePerHour | https://www.peopleperhour.com/freelancer/roman-zvayzxma (Freelancer Application under review) |
 | Freelancer.com | https://www.freelancer.com/u/romik37 |
 | Truelancer | https://www.truelancer.com/freelancer/romanjani |
 
@@ -18,6 +18,6 @@ Roman Uddin, GitHub: https://github.com/Romee-1018
 
 - Proposals: 5 of 20 sent, all on Truelancer (see the send log). No responses yet.
 - Upwork: 0 free Connects, none bought (`screenshots/proposals/upwork-connects-0.jpg`).
-- PeoplePerHour: sending needs an approved Freelancer Application, not completed yet.
-- Freelancer.com: bidding needs extra profile details, not completed yet.
+- PeoplePerHour: Freelancer Application sent on 20 December, still under review, so no proposals yet. No subscription bought.
+- Freelancer.com: portfolio item published (`screenshots/profiles/freelancer-portfolio.jpg`). Bidding still needs an address on the profile.
 - App screenshots: `screenshots/app/` (web build of the app at phone size, 390x844).
