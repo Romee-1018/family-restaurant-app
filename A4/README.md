@@ -20,4 +20,4 @@ Roman Uddin, GitHub: https://github.com/Romee-1018
 - Upwork: 0 free Connects, none bought (`screenshots/proposals/upwork-connects-0.jpg`).
 - PeoplePerHour: sending needs an approved Freelancer Application, not completed yet.
 - Freelancer.com: bidding needs extra profile details, not completed yet.
-- Portfolio items: not added yet.
+- App screenshots: `screenshots/app/` (web build of the app at phone size, 390x844).
