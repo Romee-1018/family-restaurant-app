@@ -12,3 +12,12 @@ Roman Uddin, GitHub: https://github.com/Romee-1018
 - [Send log](send-log.md)
 - Profile and portfolio screenshots: `screenshots/profiles/`
 - Proposal screenshots: `screenshots/proposals/`
+
+
+## Status on 20 December 2026
+
+- Proposals: 5 of 20 sent, all on Truelancer (see the send log). No responses yet.
+- Upwork: 0 free Connects, none bought (`screenshots/proposals/upwork-connects-0.jpg`).
+- PeoplePerHour: sending needs an approved Freelancer Application, not completed yet.
+- Freelancer.com: bidding needs extra profile details, not completed yet.
+- Portfolio items: not added yet.
