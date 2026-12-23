@@ -5,7 +5,7 @@ Roman Uddin, GitHub: https://github.com/Romee-1018
 | Platform | Profile link |
 |---|---|
 | Upwork | https://www.upwork.com/freelancers/~01d511643f172ecbbe |
-| PeoplePerHour | https://www.peopleperhour.com/freelancer/roman-react-native-and-expo-mobile-app-zvayzxma (Freelancer Application under review) |
+| PeoplePerHour | https://www.peopleperhour.com/freelancer/roman-react-native-and-expo-mobile-app-zvayzxma |
 | Freelancer.com | https://www.freelancer.com/u/romik37 |
 | Truelancer | https://www.truelancer.com/freelancer/romanjani |
 
@@ -14,12 +14,14 @@ Roman Uddin, GitHub: https://github.com/Romee-1018
 - Proposal screenshots: `screenshots/proposals/`
 
 
-## Status on 20 December 2026
+## Status on 23 December 2026
 
-- Proposals: 10 of 20 sent, 5 on Truelancer and 5 on Freelancer.com (see the send log). No responses yet.
+- Proposals: 20 sent. 5 on Truelancer and 5 on Freelancer.com (20 December), 10 on LinkedIn (23 December). No responses yet.
+- LinkedIn is not one of the four platforms in the assignment. I used it because free proposals were not possible on PeoplePerHour and Upwork. Each proposal is a public comment on a post asking for app developers (`screenshots/proposals/linkedin-*.jpg`). The screenshots cut long comments short.
+- The LinkedIn proposals were sent after the 20 December deadline.
+- PeoplePerHour: application is complete, but proposal credits need a paid membership (`screenshots/proposals/peopleperhour-membership-required.jpg`). Nothing bought.
 - Upwork: 0 free Connects, none bought (`screenshots/proposals/upwork-connects-0.jpg`).
 - Guru (tried instead of Upwork): 10 free bids, but the mobile app jobs I checked need ID verification, paid membership or $1,000 earnings (`screenshots/proposals/guru-cannot-apply.jpg`). No quote sent, nothing bought.
-- PeoplePerHour: Freelancer Application sent on 20 December, still under review, so no proposals yet. No subscription bought.
 - Freelancer.com: portfolio item published (`screenshots/profiles/freelancer-portfolio.jpg`) and 5 free bids used.
 - App screenshots: `screenshots/app/` (web build of the app at phone size, 390x844).
 - Portfolio items added on all four profiles (`screenshots/profiles/*-portfolio.jpg`).

@@ -12,13 +12,13 @@
 | 8 | Freelancer.com | [Fix Mobile App Functionality](https://www.freelancer.com/projects/mobile-development/fix-mobile-app-functionality) | 20 Dec 2026 | ₹750-1,250 per hour | 1 free bid | Small bug fix task, matches my level | No response yet |
 | 9 | Freelancer.com | [Build a Local News App](https://www.freelancer.com/projects/app-designer/build-local-news-app) | 20 Dec 2026 | ₹750-1,250 per hour | 1 free bid | Simple content and alerts app in React Native | No response yet |
 | 10 | Freelancer.com | [React Native AdMob Compliance Audit](https://www.freelancer.com/projects/react-native/react-native-admob-compliance-audit) | 20 Dec 2026 | ₹600-1,500 fixed | 1 free bid | Small React Native code review with a clear scope | No response yet |
-| 11 | | | | | | | |
-| 12 | | | | | | | |
-| 13 | | | | | | | |
-| 14 | | | | | | | |
-| 15 | | | | | | | |
-| 16 | | | | | | | |
-| 17 | | | | | | | |
-| 18 | | | | | | | |
-| 19 | | | | | | | |
-| 20 | | | | | | | |
+| 11 | LinkedIn (post comment) | [Freelance React Native iOS Developer (Kayla Johnson)](https://www.linkedin.com/feed/update/urn:li:activity:7540609983541997568/) | 23 Dec 2026 | Not stated | Free (public comment) | Softball app in React Native; asked only about screen work | No response yet |
+| 12 | LinkedIn (post comment) | [Freelance Mobile App Developer, Android and iOS (Vishal Kaushik)](https://www.linkedin.com/feed/update/urn:li:activity:7541476224972476416/) | 23 Dec 2026 | Negotiable | Free (public comment) | Single freelancer wanted, React Native accepted | No response yet |
+| 13 | LinkedIn (post comment) | [Freelance Mobile App Developers (XpertNote Analytics)](https://www.linkedin.com/feed/update/urn:li:activity:7540698180527693824/) | 23 Dec 2026 | Project based, negotiable | Free (public comment) | Freshers can apply | No response yet |
+| 14 | LinkedIn (post comment) | [Freelance Developer for MAZDOOR SYTU app (Parwat Kumar)](https://www.linkedin.com/feed/update/urn:li:activity:7540077485221302273/) | 23 Dec 2026 | Not stated | Free (public comment) | Fixes in a live React Native or Flutter app | No response yet |
+| 15 | LinkedIn (post comment) | [App Developers (ProjectX Hub)](https://www.linkedin.com/feed/update/urn:li:activity:7540800483846758401/) | 23 Dec 2026 | Project based, not stated | Free (public comment) | Students and freelancers can apply | No response yet |
+| 16 | LinkedIn (post comment) | [Freelance Mobile App Developer for upcoming project (Ahmed Salem)](https://www.linkedin.com/feed/update/urn:li:activity:7541079776233529344/) | 23 Dec 2026 | Not stated | Free (public comment) | Remote applicants welcome | No response yet |
+| 17 | LinkedIn (post comment) | [E-commerce website and apps, project based (Kapil Sharma, StackWrights)](https://www.linkedin.com/feed/update/urn:li:activity:7534527572798328832/) | 23 Dec 2026 | Not stated | Free (public comment) | Ordering flows are close to my app; offered mobile screens only | No response yet |
+| 18 | LinkedIn (post comment) | [Freelance React Native Developer (Zahid Raza)](https://www.linkedin.com/feed/update/urn:li:activity:7531916966891085824/) | 23 Dec 2026 | Not stated | Free (public comment) | React Native and REST API work | No response yet |
+| 19 | LinkedIn (post comment) | [Cross-Platform App and Web Developer, part time (Dalbir Singh)](https://www.linkedin.com/feed/update/urn:li:activity:7535586792054632448/) | 23 Dec 2026 | Not stated | Free (public comment) | Part time remote app work | No response yet |
+| 20 | LinkedIn (post comment) | [App Developer for upcoming project (Ace Wilson)](https://www.linkedin.com/feed/update/urn:li:activity:7535304840646701056/) | 23 Dec 2026 | Not stated | Free (public comment) | Small first version would suit my level | No response yet |
