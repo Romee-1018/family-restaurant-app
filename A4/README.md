@@ -2,6 +2,10 @@
 
 Roman Uddin, GitHub: https://github.com/Romee-1018
 
+## Update for Ma'am
+
+20 proposals are in the [send log](send-log.md): 5 Truelancer, 5 Freelancer.com and 10 LinkedIn. PeoplePerHour needs a paid membership and Upwork had no free Connects, so I used LinkedIn. The LinkedIn ones were sent on 23 December, after the deadline.
+
 | Platform | Profile link |
 |---|---|
 | Upwork | https://www.upwork.com/freelancers/~01d511643f172ecbbe |
